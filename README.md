@@ -36,3 +36,7 @@ Ayrı dosyaları **ya da** toplu dosyaları kullanın, ikisini birden kestirmeyi
 - Kerf payı eklenmedi, ölçüler net parça ölçüsüdür.
 - Malzeme modelde tanımlı değil, siparişte belirtilmelidir.
 - CP-05.0'da 6 mm levhada 4 adet Ø3 ve 60 adet Ø3,8 delik var. Delik çapı kalınlıktan küçük olduğundan metalde lazerle kesilemeyebilir, matkapla delinmesi gerekebilir.
+
+## 3D baskı
+
+Basılacak parçalar `3d-baski` klasöründe. Adet, boyut ve destek listesi: [3d-baski/README.md](3d-baski/README.md)
